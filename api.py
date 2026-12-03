@@ -12,5 +12,4 @@ app = (__name__)
 
 
 
-if app == (__name__):
-    
+
